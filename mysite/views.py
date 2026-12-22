@@ -140,7 +140,7 @@ def chat(conversation_id: str, prompt: str, file: TemporaryUploadedFile = None):
 
 # Create your views here.
 
-# @login_required
+@login_required
 def home(request):
     if request.user.is_authenticated:
         try:

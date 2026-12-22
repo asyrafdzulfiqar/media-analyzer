@@ -45,6 +45,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     "mysite",
+    "login"
 ]
 
 MIDDLEWARE = [
@@ -59,6 +60,8 @@ MIDDLEWARE = [
 ]
 
 ROOT_URLCONF = 'mediaAnalyzer.urls'
+
+LOGIN_URL = "/login/"
 
 TEMPLATES = [
     {
